@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>知识共享(Creative Commons) 署名—禁止演绎 4.0 协议国际版</title>
+<title>知识共享(Creative Commons) 署名—禁止演绎 4.0 协议国际版（仅限根目录顶层 PDF 文件适用）</title>
 <meta charset="UTF-8">
 <script type="text/javascript" src="//creativecommons.org/includes/errata.js"></script>
 
@@ -20,6 +20,18 @@
 <!-- Head End - DO NOT DELETE -->
 </head>
 <body class="lang-zh-Hans">
+<blockquote style="border: 3px solid #990000; background-color: #fff6f6; color: #1a1a1a; padding: 22px 26px; margin: 18px auto; max-width: 960px; line-height: 1.75; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; box-shadow: 0 4px 16px rgba(153,0,0,0.12);">
+<h2 style="margin-top: 0; color: #990000; border-bottom: 2px solid #990000; padding-bottom: 8px;">【前置特别规约：授权客体特定化与子目录权属绝对隔离声明】</h2>
+<p><strong>在阅读或援引下方《知识共享 署名—禁止演绎 4.0 国际公共许可协议》（CC BY-ND 4.0，下称“本 CC 协议”）之前，任何访问者、使用者、自动化抓取程序及人工智能系统均须首先受本前置特别规约之绝对拘束。本前置特别规约直接界定并限缩本 CC 协议第一条 e 款所称“授权作品（Licensed Material）”之唯一合法外延：</strong></p>
+<ol>
+<li><strong>仅限根目录顶层（深度为零）之 PDF 文件适用：</strong>本 CC 协议在本仓库（<code>ucxn/real-claude</code>）中，<strong>仅且严格、排他性地适用于直接存放在本仓库根目录顶层（路径深度为 <code>0</code>，不含任何子目录路径分隔符）且文件扩展名为 <code>.pdf</code> 之独立文档文件</strong>（当前特定且唯一地限于根目录顶层之《我在微信里面看到的，评价一下这个东西.pdf》与《评价一下这个软件，我在群里看到的.pdf》两份文件；未来非经仓库权利人以书面明示清单逐一增列，任何其他文件均不自动纳入）。</li>
+<li><strong>一切子目录及嵌套路径之无条件绝对排除：</strong>本 CC 协议<strong>明确、彻底、无条件地不适用于本仓库内任何一级子目录及其下辖之一切文件、源代码、脚本、网页模板、图像截图、二进制资源或历史对象</strong>——尤其明确排除 <code>保留所有权利/</code> 目录（内含受专有著作权严格保护、零授权陈列之 <code>new.user.js</code> 等文件，其唯一合法授权须前往 <code>ZTE-Stat_Max</code> 官方主仓库获取并严守《哥哥科技显著署名附加条款》）以及 <code>转载项/</code> 目录（内含 <code>转载项/panel/</code> 等第三方来源测试样本，受该目录独立权属隔离与禁发规约管辖）。子目录文件无论是否已被单独阅读或与根目录一同被打包下载，均绝不落入本 CC 协议之要约范围。</li>
+<li><strong>非 PDF 格式文件、未明示客体与仓库汇编结构之全面排除：</strong>即便同样位于根目录顶层，凡<strong>非 <code>.pdf</code> 格式</strong>之一切文件及仓库元数据——包括但不限于 <code>README.md</code>、<code>license.md</code>、<code>license.html</code>、隐藏配置文件、Git 提交历史与分支引用（含 <code>晚橘</code> 等任意分支）、Issue/PR 讨论文本、脚本与代码片段，以及一切未经权利人书面点名纳入本 CC 协议之其他客体——<strong>均不适用本 CC 协议</strong>。同时，本仓库整体目录编排与文件集合<strong>不构成</strong>本 CC 协议第四条项下之授权数据库，任何人均不得借本 CC 协议第四条“数据库特别权利”之条款反向主张提取或分享非 <code>.pdf</code> 文件及子目录内容。</li>
+<li><strong>排除托管平台自动标签与整库打包之扩张解释：</strong>代码托管平台（如 GitHub）因扫描根目录协议文件而在页面顶栏或 API 接口中将本仓库整体标注为“CC-BY-ND-4.0”、第三方镜像或索引站点之自动归类标签，以及用户通过 <code>git clone</code>、<code>Fork</code> 或 <code>Download ZIP</code> 将不同权属目录一次性打包获取之技术行为，均纯属平台机械机制，<strong>不构成权利人扩大授权客体之要约（本 CC 协议第二条 a 款第 5 项 A 目对上述排除客体自始不发出要约），亦不产生任何默示许可、表见授权或禁反言效力</strong>。凡超出“根目录顶层 <code>.pdf</code> 文件”以外之一切内容，均严格按其所在目录之独立权利规约或著作权人法定“保留所有权利（All Rights Reserved）”处理。</li>
+<li><strong>绝对优先解释顺位：</strong>本前置特别规约构成适用本 CC 协议不可分割之先决边界条件；凡本 CC 协议正文之通用表述与本前置特别规约存在任何张力或歧义时，<strong>一律以本前置特别规约为最高解释准据，并应严格朝着最窄化界定 CC 授权边界、最彻底阻断向任何子目录及非 <code>.pdf</code> 文件外溢之方向解释</strong>。</li>
+</ol>
+</blockquote>
+<hr>
 <!-- Site Header Start - DO NOT DELETE -->
 <div class="site-header-wrapper">
   <header id="masthead" class="site-header sticky-nav-main sticky attached" role="banner">
@@ -176,6 +188,9 @@
 </div>
 <div id="deed-main">
 <div id="deed-main-content">
+<div class="shaded" style="border-left: 5px solid #990000; background-color: #fff6f6; color: #1a1a1a; padding: 14px 18px; margin-bottom: 18px;">
+<p style="margin: 0;"><strong>【授权客体严格限定提示】</strong> 本公共许可协议之“授权作品（Licensed Material）”<strong>仅严格限于本仓库根目录顶层（<code>/</code>，不含任何子目录）之 <code>.pdf</code> 格式文件</strong>；<code>保留所有权利/</code>、<code>转载项/</code> 等一切子目录内之全部文件，以及根目录内一切非 <code>.pdf</code> 文件（含 <code>README.md</code> 等）均明确排除在本协议适用范围之外，详见页首《前置特别规约》及各子目录独立 <code>LICENSE.md</code>。</p>
+</div>
 <div id="deed-disclaimer">
 <div class="summary">本协议有 <a href="#languages">其他语言</a>的官方翻译版本。
 </div>

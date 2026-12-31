@@ -21,11 +21,10 @@
 // @match           *://zte.home/*
 // @note            /\/menu\/dashboard/  【默认不启用,放这里当参考模板，有需要可以用。另外192.168默认启用是防呆设计，本身悬浮球并不会无条件的打扰每一个网页；这是设计的一部分、不是漏洞】
 // @exclude         *://*/cgi-bin/luci*
-// @note            发行版作者哥哥科技保留所有权利，必须完整转载，若摘取则需自行在GUI一级加上哥哥科技的显著署名；文本本身公开，请前往 GitHub 获得授权范围许可证。
 // @grant           GM_setValue
 // @grant           GM_getValue
 // @storageName     GBNPA_Storage
-// @license         LicenseRef-APL-Bro-0.2+ OR SUL-1.0 WITH AdditionRef-BroTech-Prominent-Attribution-Terms AND BR-PBY-1.0+
+// @license         LicenseRef-APL-Bro-0.3+ OR SUL-1.0 WITH AdditionRef-BroTech-Prominent-Attribution-Terms AND BR-PBY-1.0+
 // @run-at          document-body
 // @updateURL       https://github.com/ucxn/ZTE-Stat_Max/raw/refs/heads/main/new.user.js
 // @downloadURL     https://github.com/ucxn/ZTE-Stat_Max/raw/refs/heads/main/new.user.js
